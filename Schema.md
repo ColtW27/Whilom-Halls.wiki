@@ -103,6 +103,34 @@
         <td></td>
         <td></td>
     </tr>
+   <tr>
+        <td>Pricing</td>
+        <td></td>
+        <td>Null: false</td>
+        <td></td>
+        <td></td>
+    </tr>
+     <tr>
+        <td>Photographs</td>
+        <td></td>
+        <td>Null: false</td>
+        <td></td>
+        <td></td>
+    </tr>
+     <tr>
+        <td>Description</td>
+        <td></td>
+        <td>Null: false</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>Amenities</td>
+        <td></td>
+        <td>Null: false</td>
+        <td></td>
+        <td></td>
+    </tr>
     <tr>
         <td>Max Num Guests</td>
         <td></td>
@@ -191,7 +219,7 @@
         <td></td>
     </tr>
     <tr>
-        <td>User Id(guest)</td>
+        <td>Guest Id</td>
         <td>F</td>
         <td>Null: false</td>
         <td></td>
