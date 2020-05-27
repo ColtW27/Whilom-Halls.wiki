@@ -172,20 +172,12 @@
         <td></td>
     </tr>
     <tr>
-        <td>house_id</td>
+        <td>listing_id</td>
         <td>integer</td>
         <td>F</td>
         <td>Null: false</td>
         <td></td>
         <td>`belongs_to :listing`, `belongs_to :guest`</td>
-    </tr>
-    <tr>
-        <td>listing_id</td>
-        <td>integer</td>
-        <td></td>
-        <td>Null: false</td>
-        <td></td>
-        <td></td>
     </tr>
     <tr>
         <td>guest_id</td>
