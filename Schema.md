@@ -189,7 +189,7 @@
     </tr>
     <tr>
         <td>start_date</td>
-        <td>integer</td>
+        <td>string</td>
         <td></td>
         <td>Null: false</td>
         <td></td>
@@ -197,7 +197,7 @@
     </tr>
     <tr>
         <td>end_date</td>
-        <td>integer</td>
+        <td>string</td>
         <td></td>
         <td>Null: false</td>
         <td></td>
