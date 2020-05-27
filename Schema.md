@@ -67,7 +67,7 @@
         <td>P</td>
         <td>Null: false</td>
         <td></td>
-        <td>Has many Reviews</td>
+        <td>`has_many :reviews`, `has_many :bookings`</td>
     </tr>
     <tr>
         <td>name</td>
@@ -169,15 +169,15 @@
         <td>F</td>
         <td>Null: false</td>
         <td></td>
-        <td>`belongs_to :listing`, `belongs_to :guest`</td>
+        <td>`belongs_to :listing`</td>
     </tr>
     <tr>
         <td>guest_id</td>
         <td>integer</td>
-        <td></td>
+        <td>F</td>
         <td>Null: false</td>
         <td></td>
-        <td></td>
+        <td> `belongs_to :guest`</td>
     </tr>
     <tr>
         <td>num_guest</td>
