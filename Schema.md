@@ -78,14 +78,6 @@
         <td></td>
     </tr>
     <tr>
-        <td>user_id</td>
-        <td>integer</td>
-        <td>F</td>
-        <td>Null: false</td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr>
         <td>latitude</td>
         <td>string</td>
         <td></td>
@@ -169,7 +161,7 @@
         <td>P</td>
         <td>Null: false</td>
         <td></td>
-        <td></td>
+        <td>`has_one :review`</td>
     </tr>
     <tr>
         <td>listing_id</td>
