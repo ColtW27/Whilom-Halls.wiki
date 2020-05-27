@@ -62,7 +62,7 @@
         <th>Associations</th>
     </tr>
     <tr>
-        <td>house_id</td>
+        <td>id</td>
         <td>integer</td>
         <td>P</td>
         <td>Null: false</td>
