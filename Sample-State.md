@@ -6,19 +6,19 @@
             44: {
                 id: 44,
                 username: 'CynthiaRhumes33',
-                bookings: [2, 6],
+                booking_ids: [2, 6],
             },
 
             35: {
                 id: 35,
                 username: 'FrancisBinns2',
-                bookings: [3],
+                booking_ids: [3],
             },
 
             61: {
                 id: 61,
-                username: 'FrancisBinns2',
-                bookings: [3],
+                username: 'MaliciousMom9',
+                booking_ids: [3],
             }
         },
 
@@ -28,7 +28,6 @@
                 listing_id: 11,
                 guest_id: 44,
                 num_guest: 2,
-                review_id: 63
                 start_date: '06-20-2020',
                 end_date: '06-26-2020'
             },
@@ -38,7 +37,6 @@
                 listing_id: 14,
                 guest_id: 44,
                 num_guest: 3,
-                review_id: 72
                 start_date: '09-01-2020',
                 end_date: '09-13-2020'
             },
@@ -48,7 +46,6 @@
                 listing_id: 18,
                 guest_id: 35,
                 num_guest: 6,
-                review_id: 76
                 start_date: '10-31-2020',
                 end_date: '11-31-2035'
             }
