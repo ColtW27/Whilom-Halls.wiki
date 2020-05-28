@@ -20,7 +20,7 @@
 
 
 ## **Reviews**
-* GET /api/reviews - Fetching all reviews for a listing's show page
+* GET /api/reviews - Fetching all reviews for a listing's show page.
 * GET /api/reviews/new - Fetches the form to create a new review.
 * POST /api/review - Creating a new review for a booking.
 
