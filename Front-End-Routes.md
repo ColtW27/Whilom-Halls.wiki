@@ -24,7 +24,8 @@
 * /listing
   * ListingIndex
     * GoogleMapShow
-* /listing/listingId
+* /listing/:listingId
   * ListingShow
-    * BookingForm
     * ReviewIndex
+* /booking/:bookingId
+  * BookingForm
