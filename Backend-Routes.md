@@ -4,8 +4,8 @@
 ## API Endpoints
 
 ## **Users**
-* GET /api/users- fetches a given user from the database upon login
-* POST /api/users - used during the signup process
+* GET /api/users- fetches a given user (i.e. host used later)
+* POST /api/users - used during the signup/ login process
 
 ## **Session**
 * POST /api/session - Logging in
@@ -17,11 +17,11 @@
 
 ## **Bookings**
 * GET /api/booking/:id - Fetching a single booking to display to a user.
+* POST /api/booking - Used for creating a new booking
 
 
 ## **Reviews**
 * GET /api/reviews - Fetching all reviews for a listing's show page.
-* GET /api/reviews/new - Fetches the form to create a new review.
 * POST /api/review - Creating a new review for a booking.
 
 ### Extra notes on routes
