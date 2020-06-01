@@ -12,7 +12,6 @@
 * /
   * Main page
   * RandomIndex 
-*
 * /login
   * SessionForm (modal)
 * /signup
