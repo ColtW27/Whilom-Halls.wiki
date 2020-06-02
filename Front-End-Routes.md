@@ -12,10 +12,8 @@
 * /
   * Main page
   * RandomIndex 
-* /login
-  * SessionForm (modal)
-* /signup
-  * SignupForm (modal)
+  * login (optional)
+  * signup (optional)
 
 * /search
   * SearchIndex
@@ -26,5 +24,7 @@
 * /listing/:listingId
   * ListingShow
     * ReviewIndex
+    * GoogleMapShow
+    * BookingForm
 * /booking/:bookingId
-  * BookingForm
+ 
