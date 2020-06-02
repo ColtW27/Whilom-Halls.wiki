@@ -15,9 +15,11 @@
 * GET /api/listings - Fetching all listings to display on the index page.
 * GET /api/listing/:id - Fetching a single listing for a show page.
 
+
 ## **Bookings**
 * GET /api/booking/:id - Fetching a single booking to display to a user.
 * POST /api/booking - Used for creating a new booking
+* DELETE /api/booking - Used to delete a booking within a given time frame
 
 
 ## **Reviews**
