@@ -5,19 +5,25 @@
         users: {
             44: {
                 id: 44,
-                username: 'CynthiaRhumes33',
+                first_name: 'Cynthia',
+                last_name: 'Rhumes',
+                email: 'CynthiaRhumes33',
                 booking_ids: [2, 6],
             },
 
             35: {
                 id: 35,
-                username: 'FrancisBinns2',
+                first_name: 'Francis',
+                last_name: 'Binns',
+                email: 'FrancisBinns2',
                 booking_ids: [3],
             },
 
             61: {
                 id: 61,
-                username: 'MaliciousMom9',
+                first_name: 'Karen',
+                last_name: 'Scott',
+                email: 'MaliciousMom9',
                 booking_ids: [3],
             }
         },
